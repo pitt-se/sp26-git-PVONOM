@@ -7,10 +7,9 @@ public class CommitCafe {
 
     public static void brew(String drink) {
         cups++;
-        System.out.println(drink);
-        System.out.println("lalalalala");
-        // STUDENT_TODO_2A: Implement - add 1 to cups & print a message
-        // STUDENT_TODO_2B: Add a second brew-related improvement
+
+        System.out.println("CoffeeBot brewed " + drink + ". I like my IDE like my coffee: dark theme, no sugarcoating.");
+        System.out.println("[BOT CHECK] drink length = " + drink.length()); // STUDENT_TODO_2B: Add a second brew-related improvement
     }
 
     public static void printSummary() {
